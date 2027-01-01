@@ -4,4 +4,4 @@ Selamat datang di halaman GitHub saya. Di sini saya menyimpan latihan kode, eksp
 
 Sedang dipelajari: PLC, HMI, SCADA, IOT, MECHATRONICS
 
-Terhubung lewat [LinkedIn](https://www.linkedin.com/in/username-kamu).
+Terhubung lewat [LinkedIn](https://www.linkedin.com/in/username-kamu](https://www.linkedin.com/in/fajrin-azka-faturahman-696612373).
